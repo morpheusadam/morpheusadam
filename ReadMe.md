@@ -97,6 +97,26 @@ Most-starred repositories, with live star counts.
 | [Iranian University](https://github.com/morpheusadam/iranian-univercity) | ![](https://img.shields.io/github/stars/morpheusadam/iranian-univercity?style=flat&label=&color=ffca28) | Laravel 10 university management system | Laravel |
 | [nightai / MagicAI](https://github.com/morpheusadam/nightai) | ![](https://img.shields.io/github/stars/morpheusadam/nightai?style=flat&label=&color=ffca28) | Laravel AI SaaS — text, chat, image, voice and video | Laravel · AI |
 
+## Tools I built with AI
+
+Small, practical open-source tools I use every day.
+
+| Project | Stars | What it is | Stack |
+| :--- | :---: | :--- | :--- |
+| [v2ray-config](https://github.com/morpheusadam/v2ray-config) | ![](https://img.shields.io/github/stars/morpheusadam/v2ray-config?style=flat&label=&color=ffca28) | Free V2Ray subscription links, rebuilt from measurement every day | Python · Actions |
+| [Moonwalker](https://github.com/morpheusadam/Moonwalker) | ![](https://img.shields.io/github/stars/morpheusadam/Moonwalker?style=flat&label=&color=ffca28) | Floating AI assistant for whatever is on your screen | Python · Qt |
+| [claude-code-skills](https://github.com/morpheusadam/claude-code-skills) | ![](https://img.shields.io/github/stars/morpheusadam/claude-code-skills?style=flat&label=&color=ffca28) | Self-made Claude Code skills: Persian explainer YouTube, LLM wiki, CLAUDE.md template | Claude Code |
+| [claude-code-router-hooks](https://github.com/morpheusadam/claude-code-router-hooks) | ![](https://img.shields.io/github/stars/morpheusadam/claude-code-router-hooks?style=flat&label=&color=ffca28) | Hooks that route heavy prompts to a stronger model and warn before context gets long | PowerShell |
+| [tahesab-ai-assistant](https://github.com/morpheusadam/tahesab-ai-assistant) | ![](https://img.shields.io/github/stars/morpheusadam/tahesab-ai-assistant?style=flat&label=&color=ffca28) | AI tutor backend: Claude Code bridge, MCP desktop tools, Whisper, TTS, screen parsing | Python · MCP |
+| [nava-music](https://github.com/morpheusadam/nava-music) | ![](https://img.shields.io/github/stars/morpheusadam/nava-music?style=flat&label=&color=ffca28) | Lightweight YouTube Music desktop client | Rust · Tauri · Svelte |
+| [livesubs](https://github.com/morpheusadam/livesubs) | ![](https://img.shields.io/github/stars/morpheusadam/livesubs?style=flat&label=&color=ffca28) | Live subtitles and Persian translation for any audio on Windows | Python · Whisper |
+| [lyricsfa](https://github.com/morpheusadam/lyricsfa) | ![](https://img.shields.io/github/stars/morpheusadam/lyricsfa?style=flat&label=&color=ffca28) | Floating synced lyrics with Persian translation | Python |
+| [claude-chat-companion](https://github.com/morpheusadam/claude-chat-companion) | ![](https://img.shields.io/github/stars/morpheusadam/claude-chat-companion?style=flat&label=&color=ffca28) | Hotkey game companion chat driven by the Claude CLI | Python |
+| [victoria-launcher-niagara](https://github.com/morpheusadam/victoria-launcher-niagara) | ![](https://img.shields.io/github/stars/morpheusadam/victoria-launcher-niagara?style=flat&label=&color=ffca28) | Niagara-style fork of Victoria Launcher for Android | Kotlin · Compose |
+| [yt-helper-android](https://github.com/morpheusadam/yt-helper-android) | ![](https://img.shields.io/github/stars/morpheusadam/yt-helper-android?style=flat&label=&color=ffca28) | Android helper: skip YouTube ads, sleep timer | Kotlin |
+| [windows-gamemode](https://github.com/morpheusadam/windows-gamemode) | ![](https://img.shields.io/github/stars/morpheusadam/windows-gamemode?style=flat&label=&color=ffca28) | One-click game mode for Windows laptops | PowerShell |
+| [pc-game-tools](https://github.com/morpheusadam/pc-game-tools) | ![](https://img.shields.io/github/stars/morpheusadam/pc-game-tools?style=flat&label=&color=ffca28) | Keybind scripts and a bilingual subtitle builder for PC games | AHK · Python |
+
 ## GitHub activity
 
 <img src="https://github-readme-streak-stats.herokuapp.com?user=morpheusadam&theme=tokyonight&hide_border=true" alt="GitHub streak" />
