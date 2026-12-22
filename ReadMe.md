@@ -5,6 +5,9 @@
 <a href="https://bineret.com"><img src="assets/pill-red.svg" width="300" alt="Red pill: hire me, bineret.com"/></a>
 <a href="https://t.me/Bineretweb"><img src="assets/pill-blue.svg" width="300" alt="Blue pill: join t.me/Bineretweb"/></a>
 
+### Hire me
+<sub>Open to AI engineering work: voice agents, LLM agents, backend, Rust, WordPress and automation. Freelance projects accepted.<br/>
+Telegram <a href="https://t.me/Bineretweb">@Bineretweb</a> · <a href="https://bineret.com">bineret.com</a> · <a href="https://bineret.com/resume/">Resume</a></sub>
 <br/><br/>
 <img src="assets/terminal.svg" width="760" alt="whoami"/>
 
@@ -47,6 +50,7 @@
 <a href="https://bineret.com">bineret.com</a> ·
 <a href="https://t.me/Bineretweb">Telegram</a> ·
 <a href="mailto:morpheusadam95@gmail.com">Email</a> ·
-<a href="https://github.com/morpheusadam/.github/blob/main/DONATE.md">Support my work</a>
+<a href="https://github.com/morpheusadam/.github/blob/main/DONATE.md">Support my work</a> ·
+<a href="https://buymeacoffee.com/bineret">Buy me a coffee</a>
 
 </div>
