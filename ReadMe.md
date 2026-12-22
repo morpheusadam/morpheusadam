@@ -11,15 +11,21 @@
 <br/><br/>
 <img src="assets/stats.svg" width="100%" alt="GitHub stats"/>
 
+### Built with AI
+
+<sub>Most of my 2026 work is built hand in hand with AI coding agents. Two that worked out: <b>Dualyrics</b> (live translated subtitles) and <b>Nava</b> (a Rust music player).</sub>
+
+<table align="center">
+<tr><td><a href="https://github.com/morpheusadam/Dualyrics"><img src="assets/card-Dualyrics.svg" width="480" alt="Dualyrics"/></a></td><td><a href="https://github.com/morpheusadam/nava-music"><img src="assets/card-nava-music.svg" width="480" alt="nava-music"/></a></td></tr>
+</table>
+
 ### Selected projects
 
 <table align="center">
 <tr><td><a href="https://github.com/morpheusadam/sotun"><img src="assets/card-sotun.svg" width="480" alt="sotun"/></a></td><td><a href="https://github.com/morpheusadam/zeonyar"><img src="assets/card-zeonyar.svg" width="480" alt="zeonyar"/></a></td></tr>
 <tr><td><a href="https://github.com/morpheusadam/v2ray-config"><img src="assets/card-v2ray-config.svg" width="480" alt="v2ray-config"/></a></td><td><a href="https://github.com/morpheusadam/PlayTube"><img src="assets/card-PlayTube.svg" width="480" alt="PlayTube"/></a></td></tr>
-<tr><td><a href="https://github.com/morpheusadam/nava-music"><img src="assets/card-nava-music.svg" width="480" alt="nava-music"/></a></td><td><a href="https://github.com/morpheusadam/v2rayV"><img src="assets/card-v2rayV.svg" width="480" alt="v2rayV"/></a></td></tr>
-<tr><td><a href="https://github.com/morpheusadam/LaravelCommerce"><img src="assets/card-LaravelCommerce.svg" width="480" alt="LaravelCommerce"/></a></td><td><a href="https://github.com/morpheusadam/v2rayN-Pro-Max"><img src="assets/card-v2rayN-Pro-Max.svg" width="480" alt="v2rayN-Pro-Max"/></a></td></tr>
-<tr><td><a href="https://github.com/morpheusadam/Dualyrics"><img src="assets/card-Dualyrics.svg" width="480" alt="Dualyrics"/></a></td><td><a href="https://github.com/morpheusadam/AnyPay"><img src="assets/card-AnyPay.svg" width="480" alt="AnyPay"/></a></td></tr>
-<tr><td><a href="https://github.com/morpheusadam/Solova"><img src="assets/card-Solova.svg" width="480" alt="Solova"/></a></td><td><a href="https://github.com/morpheusadam/awesome-claude-token-optimizer"><img src="assets/card-awesome-claude-token-optimizer.svg" width="480" alt="awesome-claude-token-optimizer"/></a></td></tr>
+<tr><td><a href="https://github.com/morpheusadam/LaravelCommerce"><img src="assets/card-LaravelCommerce.svg" width="480" alt="LaravelCommerce"/></a></td><td><a href="https://github.com/morpheusadam/laravel-rtl-admin"><img src="assets/card-laravel-rtl-admin.svg" width="480" alt="laravel-rtl-admin"/></a></td></tr>
+<tr><td><a href="https://github.com/morpheusadam/morpheus-toolbox"><img src="assets/card-morpheus-toolbox.svg" width="480" alt="morpheus-toolbox"/></a></td><td><a href="https://github.com/morpheusadam/awesome-claude-token-optimizer"><img src="assets/card-awesome-claude-token-optimizer.svg" width="480" alt="awesome-claude-token-optimizer"/></a></td></tr>
 </table>
 
 <sub>All repositories: <a href="https://github.com/morpheusadam?tab=repositories">github.com/morpheusadam</a></sub>

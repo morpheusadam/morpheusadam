@@ -16,17 +16,15 @@ SANS = "'Segoe UI','Inter',system-ui,-apple-system,'Helvetica Neue',Arial,sans-s
 RM = "@media (prefers-reduced-motion: reduce){*{animation:none!important}}"
 
 FLAGSHIPS = [  # repo, one-line pitch (shown on the card)
+    ("Dualyrics", "Live translated subtitles for anything you hear on Windows. Built with AI."),
+    ("nava-music", "Fast, ad-free YouTube Music desktop player. Rust + Tauri v2, built with AI."),
     ("sotun", "Agent-first, model-driven engine for multi-tenant business software. Rust."),
     ("zeonyar", "Manage WordPress + WooCommerce from your phone or desktop. Free, open source."),
-    ("v2ray-config", "Free V2Ray/Xray subscription links, re-measured and rebuilt every day."),
+    ("v2ray-config", "Free V2Ray/Xray configs rebuilt daily, plus Android and Windows clients."),
     ("PlayTube", "Self-hosted video CMS and sharing platform with live streaming."),
-    ("nava-music", "Fast, ad-free YouTube Music desktop player. Rust + Tauri v2."),
-    ("v2rayV", "Android V2Ray/Xray client that finds working servers for you."),
     ("LaravelCommerce", "Laravel 11 e-commerce platform: storefront, admin, multi-vendor."),
-    ("v2rayN-Pro-Max", "Automatic V2Ray/Xray client for Windows with one-click Auto Mode."),
-    ("Dualyrics", "Live translated subtitles for anything you hear on Windows."),
-    ("AnyPay", "One PHP/Laravel payments library for 40+ gateways."),
-    ("Solova", "Self-hosted freelance project manager: a Trello + Jira alternative."),
+    ("laravel-rtl-admin", "Laravel 11 admin dashboard built right-to-left first (Persian, Arabic)."),
+    ("morpheus-toolbox", "Small AI, media, network and Windows tools I built for my own daily use."),
     ("awesome-claude-token-optimizer", "Hooks, routing and an A/B script that cut Claude Code token use."),
 ]
 LANG_COLORS = {"Rust": "#dea584", "Python": "#3572A5", "JavaScript": "#f1e05a", "TypeScript": "#3178c6",
