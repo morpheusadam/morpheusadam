@@ -19,11 +19,13 @@ FLAGSHIPS = [  # repo, one-line pitch (shown on the card)
     ("Dualyrics", "Live translated subtitles for anything you hear on Windows. Built with AI."),
     ("nava-music", "Fast, ad-free YouTube Music desktop player. Rust + Tauri v2, built with AI."),
     ("sotun", "Agent-first, model-driven engine for multi-tenant business software. Rust."),
-    ("zeonyar", "Manage WordPress + WooCommerce from your phone or desktop. Free, open source."),
     ("v2ray-config", "Free V2Ray/Xray configs rebuilt daily, plus Android and Windows clients."),
+    ("v2rayV", "V2Ray/Xray client for Android that finds working servers for you."),
     ("PlayTube", "Self-hosted video CMS and sharing platform with live streaming."),
     ("LaravelCommerce", "Laravel 11 e-commerce platform: storefront, admin, multi-vendor."),
     ("laravel-rtl-admin", "Laravel 11 admin dashboard built right-to-left first (Persian, Arabic)."),
+    ("TeleGuard", "Laravel Telegram group bot: automated moderation and an admin panel."),
+    ("sarbast", "Offline-first accounting software with a gold and jewelry edition."),
     ("morpheus-toolbox", "Small AI, media, network and Windows tools I built for my own daily use."),
     ("awesome-claude-token-optimizer", "Hooks, routing and an A/B script that cut Claude Code token use."),
 ]
@@ -256,7 +258,7 @@ def live():
         if len(batch) < 100:
             break
         page += 1
-    repos = [r for r in repos if not r["fork"] and not r["archived"]]
+    repos = [r for r in repos if not r["fork"]]  # archived ones keep their stars
     by = {r["name"]: r for r in repos}
     stars = sum(r["stargazers_count"] for r in repos)
     langs = len({r["language"] for r in repos if r["language"]})
