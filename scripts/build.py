@@ -22,11 +22,7 @@ FLAGSHIPS = [  # repo, one-line pitch (shown on the card)
     ("v2ray-config", "Free V2Ray/Xray configs rebuilt daily, plus Android and Windows clients."),
     ("v2rayV", "V2Ray/Xray client for Android that finds working servers for you."),
     ("PlayTube", "Self-hosted video CMS and sharing platform with live streaming."),
-    ("LaravelCommerce", "Laravel 11 e-commerce platform: storefront, admin, multi-vendor."),
-    ("laravel-rtl-admin", "Laravel 11 admin dashboard built right-to-left first (Persian, Arabic)."),
-    ("TeleGuard", "Laravel Telegram group bot: automated moderation and an admin panel."),
     ("sarbast", "Offline-first accounting software with a gold and jewelry edition."),
-    ("morpheus-toolbox", "Small AI, media, network and Windows tools I built for my own daily use."),
     ("awesome-claude-token-optimizer", "Hooks, routing and an A/B script that cut Claude Code token use."),
 ]
 LANG_COLORS = {"Rust": "#dea584", "Python": "#3572A5", "JavaScript": "#f1e05a", "TypeScript": "#3178c6",

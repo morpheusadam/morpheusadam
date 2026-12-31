@@ -20,7 +20,7 @@ Telegram <a href="https://t.me/Bineretweb">@Bineretweb</a> · <a href="https://b
 
 <table align="center">
 <tr><td><a href="https://github.com/morpheusadam/Dualyrics"><img src="assets/card-Dualyrics.svg" width="480" alt="Dualyrics"/></a></td><td><a href="https://github.com/morpheusadam/nava-music"><img src="assets/card-nava-music.svg" width="480" alt="nava-music"/></a></td></tr>
-<tr><td><a href="https://github.com/morpheusadam/awesome-claude-token-optimizer"><img src="assets/card-awesome-claude-token-optimizer.svg" width="480" alt="awesome-claude-token-optimizer"/></a></td><td><a href="https://github.com/morpheusadam/morpheus-toolbox"><img src="assets/card-morpheus-toolbox.svg" width="480" alt="morpheus-toolbox"/></a></td></tr>
+<tr><td colspan="2" align="center"><a href="https://github.com/morpheusadam/awesome-claude-token-optimizer"><img src="assets/card-awesome-claude-token-optimizer.svg" width="480" alt="awesome-claude-token-optimizer"/></a></td></tr>
 </table>
 
 ### Network and privacy
@@ -29,17 +29,11 @@ Telegram <a href="https://t.me/Bineretweb">@Bineretweb</a> · <a href="https://b
 <tr><td><a href="https://github.com/morpheusadam/v2ray-config"><img src="assets/card-v2ray-config.svg" width="480" alt="v2ray-config"/></a></td><td><a href="https://github.com/morpheusadam/v2rayV"><img src="assets/card-v2rayV.svg" width="480" alt="v2rayV"/></a></td></tr>
 </table>
 
-### Web platforms
-
-<table align="center">
-<tr><td><a href="https://github.com/morpheusadam/PlayTube"><img src="assets/card-PlayTube.svg" width="480" alt="PlayTube"/></a></td><td><a href="https://github.com/morpheusadam/LaravelCommerce"><img src="assets/card-LaravelCommerce.svg" width="480" alt="LaravelCommerce"/></a></td></tr>
-<tr><td><a href="https://github.com/morpheusadam/laravel-rtl-admin"><img src="assets/card-laravel-rtl-admin.svg" width="480" alt="laravel-rtl-admin"/></a></td><td><a href="https://github.com/morpheusadam/TeleGuard"><img src="assets/card-TeleGuard.svg" width="480" alt="TeleGuard"/></a></td></tr>
-</table>
-
-### Business software
+### Web and business platforms
 
 <table align="center">
 <tr><td><a href="https://github.com/morpheusadam/sotun"><img src="assets/card-sotun.svg" width="480" alt="sotun"/></a></td><td><a href="https://github.com/morpheusadam/sarbast"><img src="assets/card-sarbast.svg" width="480" alt="sarbast"/></a></td></tr>
+<tr><td colspan="2" align="center"><a href="https://github.com/morpheusadam/PlayTube"><img src="assets/card-PlayTube.svg" width="480" alt="PlayTube"/></a></td></tr>
 </table>
 
 <sub>Also: <a href="https://zeonyar.com">ZeonYar</a> · All repositories: <a href="https://github.com/morpheusadam?tab=repositories">github.com/morpheusadam</a></sub>
